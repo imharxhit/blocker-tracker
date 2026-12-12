@@ -1,0 +1,9 @@
+id,title,category,severity,owner,days_open,sla_days,status
+BLK01,Staging API credentials expired,Environment,High,DevOps,3,2,Open
+BLK02,Acceptance criteria unclear on checkout story,Requirements,Medium,Product Owner,2,3,Open
+BLK03,QA test data not refreshed,Testing,High,QA Lead,4,2,Open
+BLK04,Sandbox webhook rate limit,External,Low,Backend Dev,1,5,Resolved
+BLK05,Waiting for design sign off on error screens,Design,Medium,UX Designer,6,5,Waiting
+BLK06,Build server running out of disk space,Environment,High,DevOps,1,1,Open
+BLK07,Vendor has not replied about test account,External,Medium,Scrum Master,two,3,Open
+BLK08,Nobody sure who owns the VPN access request,Access,Low,,2,3,Open

@@ -1,0 +1,33 @@
+Open impediments: 6, past SLA: 3
+
+BLK03  High    OVERDUE  QA test data not refreshed
+       QA Lead, 4 days open, SLA 2, status Open
+BLK01  High    OVERDUE  Staging API credentials expired
+       DevOps, 3 days open, SLA 2, status Open
+BLK05  Medium  OVERDUE  Waiting for design sign off on error screens
+       UX Designer, 6 days open, SLA 5, status Waiting
+BLK06  High             Build server running out of disk space
+       DevOps, 1 days open, SLA 1, status Open
+BLK02  Medium           Acceptance criteria unclear on checkout story
+       Product Owner, 2 days open, SLA 3, status Open
+BLK08  Low              Nobody sure who owns the VPN access request
+       nobody yet, 2 days open, SLA 3, status Open
+
+Who has the most open items:
+  DevOps: 2
+  QA Lead: 1
+  UX Designer: 1
+  Product Owner: 1
+  nobody yet: 1
+
+Raise at the Daily Scrum or chase today:
+  Ask QA Lead for an update on BLK03 (QA test data not refreshed)
+  Ask DevOps for an update on BLK01 (Staging API credentials expired)
+  Ask UX Designer for an update on BLK05 (Waiting for design sign off on error screens)
+  Find an owner for BLK08 (Nobody sure who owns the VPN access request)
+
+Observations:
+  Environment has 2 open impediments (BLK01, BLK06). One is bad luck, two starts to look like a pattern and could go to the Retrospective.
+  BLK05 has been waiting on UX Designer for 6 days, SLA is 5. Maybe the Product Owner can help push it.
+
+Warning: BLK07: days_open or sla_days is not a number, skipped
